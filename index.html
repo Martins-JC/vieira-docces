@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2c1618" />
+  <meta name="description" content="Vieira Docces — confeitaria artesanal, presentes e encomendas especiais." />
+  <title>Vieira Docces — Confeitaria Artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">Produção artesanal • Encomendas especiais • Atendimento personalizado</div>
+
+  <header class="nav" id="topo">
+    <a class="brand" href="#topo" aria-label="Vieira Docces, início">
+      <span class="brand-mark">VD</span>
+      <span><strong>Vieira</strong><small>DOCCES</small></span>
+    </a>
+    <nav>
+      <a href="#colecao">Coleção</a>
+      <a href="#sobre">Nossa história</a>
+      <a href="#encomendas">Encomendas</a>
+    </nav>
+    <button class="cart-button" id="openCart" aria-label="Abrir carrinho">
+      <span>Carrinho</span><b id="cartCount">0</b>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <div class="eyebrow">CONFEITARIA ARTESANAL</div>
+        <h1>Doces feitos para<br><em>virar memória.</em></h1>
+        <p>Criações delicadas, sabores marcantes e acabamento impecável para transformar pequenos momentos em ocasiões especiais.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#colecao">Ver produtos</a>
+          <a class="btn ghost" href="#encomendas">Fazer encomenda</a>
+        </div>
+        <div class="hero-notes"><span>✦ Produção artesanal</span><span>✦ Feito sob encomenda</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-frame">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=88" alt="Bolo de confeitaria decorado" />
+        </div>
+        <div class="floating-card"><strong>Feito à mão</strong><span>com cuidado em cada detalhe</span></div>
+      </div>
+    </section>
+
+    <section class="category-strip" aria-label="Categorias">
+      <button class="chip active" data-filter="todos">Todos</button>
+      <button class="chip" data-filter="bolos">Bolos</button>
+      <button class="chip" data-filter="doces">Doces</button>
+      <button class="chip" data-filter="presentes">Presentes</button>
+      <button class="chip" data-filter="sobremesas">Sobremesas</button>
+    </section>
+
+    <section class="collection" id="colecao">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow">OS MAIS DESEJADOS</div><h2>Escolha seu doce favorito</h2></div>
+        <p>Uma seleção pensada para presentear, celebrar ou simplesmente deixar o dia mais doce.</p>
+      </div>
+      <div class="products" id="productGrid"></div>
+    </section>
+
+    <section class="editorial reveal" id="sobre">
+      <div class="editorial-image"><img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?auto=format&fit=crop&w=1200&q=88" alt="Confeiteira preparando doces artesanais" /></div>
+      <div class="editorial-copy">
+        <div class="eyebrow">FEITO COM PROPÓSITO</div>
+        <h2>Confeitaria que se percebe nos detalhes.</h2>
+        <p>Da escolha dos ingredientes ao acabamento final, cada criação é preparada com cuidado para entregar sabor, beleza e uma experiência que começa antes da primeira mordida.</p>
+        <div class="stats"><div><strong>100%</strong><span>artesanal</span></div><div><strong>Feito</strong><span>sob encomenda</span></div><div><strong>Especial</strong><span>para cada ocasião</span></div></div>
+      </div>
+    </section>
+
+    <section class="occasion">
+      <div class="section-heading reveal"><div><div class="eyebrow">PARA CADA MOMENTO</div><h2>Um doce para cada história</h2></div></div>
+      <div class="occasion-grid">
+        <article class="occasion-card reveal"><img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=1000&q=85" alt="Bolo de aniversário"><div><h3>Aniversários</h3><p>Bolos e doces para celebrar do seu jeito.</p></div></article>
+        <article class="occasion-card reveal"><img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?auto=format&fit=crop&w=1000&q=85" alt="Mesa elegante de doces"><div><h3>Eventos</h3><p>Composições elegantes para ocasiões especiais.</p></div></article>
+        <article class="occasion-card reveal"><img src="https://images.unsplash.com/photo-1599785209707-a456fc1337bb?auto=format&fit=crop&w=1000&q=85" alt="Caixa de doces para presente"><div><h3>Presentes</h3><p>Caixas delicadas para surpreender alguém.</p></div></article>
+      </div>
+    </section>
+
+    <section class="custom-order reveal" id="encomendas">
+      <div><div class="eyebrow light">ENCOMENDAS PERSONALIZADAS</div><h2>Tem uma ideia especial?</h2><p>Conte como você imagina. Criamos uma proposta personalizada para sua ocasião, quantidade e estilo.</p></div>
+      <a class="btn cream" href="https://www.instagram.com/vieiradocces" target="_blank" rel="noreferrer">Falar pelo Instagram</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#topo"><span class="brand-mark">VD</span><span><strong>Vieira</strong><small>DOCCES</small></span></a>
+    <p>Confeitaria artesanal feita para momentos que merecem ser lembrados.</p>
+    <div class="footer-links"><a href="https://www.instagram.com/vieiradocces" target="_blank" rel="noreferrer">Instagram</a><a href="#colecao">Produtos</a><a href="#encomendas">Encomendas</a></div>
+    <small>© 2026 Vieira Docces. Todos os direitos reservados.</small>
+  </footer>
+
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-header"><div><small>SEU PEDIDO</small><h2>Carrinho</h2></div><button class="icon-btn" id="closeCart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><div class="empty-icon">♡</div><h3>Seu carrinho está vazio</h3><p>Escolha algo especial na nossa coleção.</p></div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="summary-row"><span>Subtotal</span><strong id="subtotal">R$ 0,00</strong></div>
+      <small>Entrega ou retirada e forma de pagamento serão definidos no checkout.</small>
+      <button class="btn primary full" id="goCheckout">Ir para o checkout</button>
+    </div>
+  </aside>
+
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="icon-btn modal-close" id="closeCheckout">×</button>
+      <div id="checkoutFormWrap">
+        <div class="eyebrow">FINALIZAR PEDIDO</div><h2>Quase lá.</h2><p class="muted">Preencha seus dados para concluir a solicitação.</p>
+        <form id="checkoutForm">
+          <div class="field-grid"><label>Nome<input required name="name" placeholder="Seu nome"></label><label>Telefone<input required name="phone" placeholder="(00) 00000-0000"></label></div>
+          <label>Forma de recebimento<select name="delivery" required><option value="">Selecione</option><option>Retirada</option><option>Entrega</option></select></label>
+          <label>Endereço / observações<textarea name="notes" rows="3" placeholder="Endereço, data desejada, ponto de referência ou observações"></textarea></label>
+          <label>Pagamento<select name="payment" required><option value="">Selecione</option><option>Pix</option><option>Cartão na entrega/retirada</option><option>Dinheiro</option></select></label>
+          <div class="checkout-total"><span>Total dos produtos</span><strong id="checkoutTotal">R$ 0,00</strong></div>
+          <button class="btn primary full" type="submit">Confirmar pedido</button>
+          <p class="micro">Demonstração: o pedido é registrado apenas neste navegador. Para cobrança real, conecte um gateway de pagamento e um backend.</p>
+        </form>
+      </div>
+      <div class="success" id="successState"><div class="success-icon">✓</div><h2>Pedido recebido.</h2><p>Seu pedido foi registrado com sucesso nesta demonstração.</p><div class="order-number" id="orderNumber"></div><button class="btn primary" id="finishOrder">Voltar à loja</button></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
